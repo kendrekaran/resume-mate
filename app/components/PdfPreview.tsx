@@ -65,7 +65,7 @@ const PDFPreview: React.FC<PDFPreviewProps> = ({ userDetails }) => {
             No Data Available
           </h2>
           <p className="text-slate-500 mb-6">
-            We couldn't find any details to generate a PDF. Please go back and fill out the form.
+            We couldn&apos;t find any details to generate a PDF. Please go back and fill out the form.
           </p>
           <button
             onClick={handleBack}
